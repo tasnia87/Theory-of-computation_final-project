@@ -1,0 +1,101 @@
+category,requirement,expected,predicted,tokens,trace,diagnostic
+basic,The system shall generate reports.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall generate reports.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall generate reports within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall generate reports within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall generate reports.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system generate reports.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall generate reports.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall reports.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall generate.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system generate shall reports.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall display user profiles.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall display user profiles.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall display user profiles within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall display user profiles within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall display user profiles.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system display user profiles.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall display user profiles.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall user profiles.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall display.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system display shall user profiles.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall export meeting records.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall export meeting records.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall export meeting records within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall export meeting records within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall export meeting records.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system export meeting records.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall export meeting records.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall meeting records.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall export.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system export shall meeting records.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall send notifications.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall send notifications.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall send notifications within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall send notifications within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall send notifications.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system send notifications.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall send notifications.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall notifications.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall send.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system send shall notifications.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall store audit logs.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall store audit logs.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall store audit logs within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall store audit logs within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall store audit logs.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system store audit logs.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall store audit logs.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall audit logs.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall store.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system store shall audit logs.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall delete account details.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall delete account details.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall delete account details within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall delete account details within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall delete account details.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system delete account details.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall delete account details.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall account details.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall delete.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system delete shall account details.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall update documents.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall update documents.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall update documents within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall update documents within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall update documents.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system update documents.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall update documents.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall documents.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall update.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system update shall documents.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall retrieve session data.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall retrieve session data.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall retrieve session data within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall retrieve session data within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall retrieve session data.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system retrieve session data.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall retrieve session data.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall session data.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall retrieve.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system retrieve shall session data.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall validate access records.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall validate access records.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall validate access records within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall validate access records within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall validate access records.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system validate access records.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall validate access records.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall access records.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall validate.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system validate shall access records.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+basic,The system shall create status messages.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+conditional,"When a user signs in, the system shall create status messages.",True,True,C S M A O,q0 -> q1 -> q2 -> q3 -> q4 -> q5,
+constrained,The system shall create status messages within five seconds.,True,True,S M A O T,q0 -> q2 -> q3 -> q4 -> q5 -> q6,
+combined,"If access is granted, the system shall create status messages within two minutes.",True,True,C S M A O T,q0 -> q1 -> q2 -> q3 -> q4 -> q5 -> q6,
+alternate_subject,The application shall create status messages.,True,True,S M A O,q0 -> q2 -> q3 -> q4 -> q5,
+missing_modal,The system create status messages.,False,False,S A O,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
+missing_subject,Shall create status messages.,False,False,M A O,q0 -> qd -> qd -> qd,"Unexpected M at position 1; expected ['C', 'S']"
+missing_action,The system shall status messages.,False,False,S M O,q0 -> q2 -> q3 -> qd,Unexpected O at position 3; expected ['A']
+missing_object,The system shall create.,False,False,S M A,q0 -> q2 -> q3 -> q4,Incomplete pattern; expected ['O']
+wrong_order,The system create shall status messages.,False,False,S A ?,q0 -> q2 -> qd -> qd,Unexpected A at position 2; expected ['M']
